@@ -1,0 +1,82 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "minecraft:short_grass": 6,
+      "minecraft:wildflowers": 6,
+      "minecraft:dirt": 5,
+      "minecraft:crafting_table": 2,
+      "minecraft:birch_log": 36,
+      "minecraft:birch_leaves": 1,
+      "minecraft:birch_planks": 20,
+      "minecraft:grass_block": 17,
+      "minecraft:stone": 13
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 3,
+      "minecraft:time_since_rest": 133001,
+      "minecraft:walk_one_cm": 159904,
+      "minecraft:leave_game": 7,
+      "minecraft:walk_under_water_one_cm": 2308,
+      "minecraft:damage_taken": 354,
+      "minecraft:play_time": 133001,
+      "minecraft:damage_dealt": 679,
+      "minecraft:jump": 461,
+      "minecraft:time_since_death": 133001,
+      "minecraft:drop": 1,
+      "minecraft:sprint_one_cm": 88470,
+      "minecraft:fall_one_cm": 14628,
+      "minecraft:total_world_time": 133001,
+      "minecraft:swim_one_cm": 939,
+      "minecraft:fly_one_cm": 2705578,
+      "minecraft:walk_on_water_one_cm": 2313,
+      "minecraft:crouch_one_cm": 26813,
+      "minecraft:sneak_time": 6806
+    },
+    "minecraft:crafted": {
+      "minecraft:stick": 8,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:stone_shovel": 1,
+      "minecraft:stone_axe": 1,
+      "minecraft:birch_planks": 124,
+      "minecraft:crafting_table": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:egg": 2,
+      "minecraft:leaf_litter": 3,
+      "minecraft:dirt": 23,
+      "minecraft:stick": 1,
+      "minecraft:cobblestone": 13,
+      "minecraft:white_carpet": 23,
+      "minecraft:grass_block": 1,
+      "minecraft:birch_planks": 20,
+      "minecraft:birch_log": 36,
+      "minecraft:wildflowers": 18,
+      "minecraft:black_carpet": 4,
+      "minecraft:crafting_table": 2
+    },
+    "minecraft:dropped": {
+      "minecraft:grass_block": 1
+    },
+    "minecraft:used": {
+      "minecraft:stone_axe": 55,
+      "minecraft:grass_block": 4204,
+      "minecraft:wildflowers": 8,
+      "minecraft:apple": 7,
+      "minecraft:wooden_pickaxe": 17,
+      "minecraft:netherite_axe": 10,
+      "minecraft:lightning_rod": 1,
+      "minecraft:mace": 11,
+      "minecraft:cobblestone": 4,
+      "minecraft:stone": 3,
+      "minecraft:stone_shovel": 17,
+      "minecraft:birch_planks": 160,
+      "minecraft:water_bucket": 10,
+      "minecraft:black_carpet": 37,
+      "minecraft:bucket": 9,
+      "minecraft:crafting_table": 3,
+      "minecraft:netherite_spear": 7,
+      "minecraft:dirt": 2062
+    }
+  },
+  "DataVersion": 4790
+}
